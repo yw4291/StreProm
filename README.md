@@ -1,5 +1,5 @@
 # StreProm
-*Wang Ye edited on Nov 09, 2025*
+*Wang Ye edited on April 21, 2026*
 
 This repository contains the code for the paper:
 **Deep learning-enabled de novo design of synthetic promoters for enhanced natural product biosynthesis in Streptomyces**.
