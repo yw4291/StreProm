@@ -2,7 +2,7 @@
 *Wang Ye edited on April 21, 2026*
 
 This repository contains the code for the paper:
-**Deep learning-enabled de novo design of synthetic promoters for enhanced natural product biosynthesis in Streptomyces**.
+**Deep learning unlocks sequence-divergent synthetic promoters to empower Streptomyces natural product engineering**.
 
 
 # Introduction
