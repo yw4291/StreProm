@@ -101,7 +101,7 @@ For academic use, this project is licensed under the MIT License (see the LICENS
 
 # Support
 If you have any questions, don't hesitate to open an issue. Every contribution is highly apprecieated!
-
+This repository provides the code accompanying our published study. We welcome bug reports and questions directly related to reproducing the published results. Please include sufficient details to reproduce any reported issue. Due to limited resources, we may not be able to provide support for custom datasets, environment-specific troubleshooting, or extensions beyond the scope of the original study.
 
 
 
